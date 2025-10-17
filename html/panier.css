@@ -1,0 +1,161 @@
+:root {
+    --blue: #26404b;
+    --green : #088a08;
+    --red : #dc3545;
+}
+
+/* Style global pour le composant .panier */
+.panier {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre du panier */
+.panier h1 {
+    font-size: 1.8em;
+    color: #343a40;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Style du tableau */
+.panier #cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.panier #cart-table thead th {
+    background-color: var(--green);
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.panier #cart-table tbody td {
+    padding: 12px;
+    text-align: center;
+    color: #495057;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Boutons d'action dans le tableau */
+.panier #cart-table button {
+    padding: 6px 10px;
+    font-size: 0.9em;
+    margin: 0 2px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.panier #cart-table button:hover {
+    opacity: 0.9;
+}
+
+.panier .add {
+    display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+}
+
+.panier img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.panier #cart-table button:first-child { /* Bouton pour ajouter quantité */
+    background-color: var(--green);
+    color: white;
+}
+
+.panier #cart-table button:nth-child(2) { /* Bouton pour réduire quantité */
+    background-color: #ffc107;
+    color: white;
+}
+
+.panier #cart-table button:last-child { /* Bouton pour retirer */
+    background-color: var(--red);
+    color: white;
+}
+
+/* Résumé et bouton de paiement */
+.panier #cart-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2em;
+    color: var(--green);
+    font-weight: 500;
+}
+
+.panier #checkout-btn {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: white;
+    background-color: var(--blue);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.panier #checkout-btn:hover {
+   
+    background-color: var(--green);
+}
+
+/* Responsive pour petits écrans */
+@media (max-width: 768px) {
+    .panier {
+        padding: 15px;
+    }
+
+    .panier h1 {
+        font-size: 1.6em;
+    }
+
+    .panier #cart-table thead {
+        display: none; /* Masquer l'en-tête du tableau */
+    }
+
+    .panier #cart-table tbody tr {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        padding: 10px;
+        border: 1px solid #dee2e6;
+        margin-bottom: 10px;
+        border-radius: 5px;
+    }
+
+    .panier #cart-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding: 8px 0;
+    }
+
+    .panier #cart-table tbody td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        color: #6c757d;
+        margin-right: 10px;
+    }
+
+    .panier #cart-summary {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .panier #checkout-btn {
+        width: 100%;
+    }
+}
