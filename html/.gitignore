@@ -1,0 +1,43 @@
+# Système
+.DS_Store
+Thumbs.db
+
+# IDE / éditeurs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Node / dépendances
+node_modules/
+npm-debug.log*
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# Build / distribution
+dist/
+build/
+out/
+coverage/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+
+# Environnements / secrets
+.env
+.env.local
+*.key
+*.pem
+
+# OS et autres
+Desktop.ini
+*.bak
+*.swp
+
+# Dossiers spécifiques éventuels
+bootstrap-*/dist/*.map
